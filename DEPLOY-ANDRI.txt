@@ -1,0 +1,13 @@
+ANDRI MODS GLORY deployment
+
+Railway Variables:
+ADMIN_PASSWORD=ANDRI
+
+Admin panel:
+https://YOUR-RAILWAY-DOMAIN/admin-panel
+(or /admin)
+
+Telegram community:
+https://t.me/+rkQluoLEOao3MGM1
+
+Deploy the entire project folder/repository, including templates/ and assets/adr-logo.jpg.
